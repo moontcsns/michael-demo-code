@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ad88f9be-5002-4c65-b49b-fb06ab14dc8e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Michael.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coke.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flight boll.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/game.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tip.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tjfvkvk.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="12" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2097090912502877" />
+      <entry key="MS500" value="2.4422493383939443" />
+      <entry key="S2" value="3.462699471671661" />
+      <entry key="S5" value="4.078310692806748" />
+      <entry key="S10" value="4.734132033786043" />
+      <entry key="S30" value="6.11845854905254" />
+      <entry key="S60" value="7.543149977656347" />
+      <entry key="M2" value="10.283269568059868" />
+      <entry key="M5" value="19.061238052676114" />
+      <entry key="M10" value="29.03090624863545" />
+      <entry key="M15" value="34.48883723052168" />
+      <entry key="M30" value="41.62538949286666" />
+      <entry key="H1" value="45.991159255953626" />
+      <entry key="H2" value="48.40927436384877" />
+      <entry key="H4" value="49.68227195093233" />
+      <entry key="D1" value="50.777203015567586" />
+      <entry key="W1" value="50.96809316743187" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.4665865235327994" />
+      <entry key="MS500" value="1.7194064754667935" />
+      <entry key="S2" value="3.075170185361383" />
+      <entry key="S5" value="3.8539560129402015" />
+      <entry key="S10" value="4.575050188063802" />
+      <entry key="S30" value="6.018848983939477" />
+      <entry key="S60" value="7.471289261133648" />
+      <entry key="M2" value="10.23294935478392" />
+      <entry key="M5" value="19.032418641673814" />
+      <entry key="M10" value="29.013570864203366" />
+      <entry key="M15" value="34.47639754657805" />
+      <entry key="M30" value="41.61864588223356" />
+      <entry key="H1" value="45.98763793116702" />
+      <entry key="H2" value="48.40747367598974" />
+      <entry key="H4" value="49.68136124727956" />
+      <entry key="D1" value="50.77704976166467" />
+      <entry key="W1" value="50.9680712376047" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FXy5ldPQz8IO67Y1rxCWMKlgkx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.coke.executor": "Run",
+    "Python.flight boll.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.tip.executor": "Run",
+    "Python.tjfvkvk.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-245168a56dbd-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.25134.203" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ad88f9be-5002-4c65-b49b-fb06ab14dc8e" name="Changes" comment="" />
+      <created>1782235530063</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782235530063</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/flight boll.py</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
